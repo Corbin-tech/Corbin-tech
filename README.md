@@ -2,7 +2,7 @@
 - 👀 I’m interested in ... Computer Science
 - 🌱 I’m currently learning ... Software Development
 - 💞️ I’m looking to collaborate on ... Anything!
-- 📫 How to reach me ... corbsjohnson@gmail.com
+- 📫 How to reach me ... corbsjohnson@proton.me
 - 😄 Pronouns: ... he/him
 - ⚡ Fun fact: ... I like rock climbing
 
