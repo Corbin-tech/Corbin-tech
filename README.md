@@ -1,12 +1,21 @@
-- 👋 Hi, I’m @Corbin-tech
-- 👀 I’m interested in ... Computer Science
-- 🌱 I’m currently learning ... Software Development
-- 💞️ I’m looking to collaborate on ... Anything!
-- 📫 How to reach me ... corbsjohnson@proton.me
-- 😄 Pronouns: ... he/him
-- ⚡ Fun fact: ... I like rock climbing
+# Hi, I'm Corbin Johnson 👋
 
-<!---
-Corbin-tech/Corbin-tech is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm an IT student at Ivy Tech Community College. I build software projects, integrate AI, and explore cybersecurity. I'm interested in computer science and software development, and I'm open to collaborating on projects.
+
+## Selected projects
+
+[Zen Frame](https://github.com/Corbin-tech/zen-frame) — a simple to-do web app for focusing on one thing at a time.
+
+[gamut](https://github.com/Corbin-tech/gamut) — a typed UI component library and design-token system for Gleam/Lustre.
+
+[Cincinnati AI Jobs](https://github.com/Corbin-tech/cincinnati-ai-jobs) — a data visualization built with D3.js.
+
+## Background
+
+I hold CompTIA A+, Network+, and Security+ certifications. My experience includes troubleshooting production equipment and CNC machine assembly.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/corbin-johnson-3865b2255/) · [Email](mailto:corbsjohnson@proton.me)
+
+He/him · I like rock climbing.
