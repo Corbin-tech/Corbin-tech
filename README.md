@@ -2,7 +2,7 @@
 
 I'm an IT student at Ivy Tech Community College. I build software projects, integrate AI, and am exploring cybersecurity. I'm interested in computer science and software development, and I'm open to collaborating on projects.
 
-## Selected projects
+## Feautured projects
 
 [Zen Frame](https://github.com/Corbin-tech/zen-frame) — a simple to-do web app for focusing on one thing at a time.
 
